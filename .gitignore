@@ -1,0 +1,12 @@
+node_modules/
+out/
+dist/
+release/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.log
+# DevTools 在开发模式下保存的本地模型交互记录。
+.devtools/
+.DS_Store

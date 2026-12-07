@@ -1,0 +1,17 @@
+#!name=Google Gemini 分流
+#!desc=将 Google Gemini 相关域名分流至指定策略组
+#!system=ios
+
+[Rule]
+# Gemini 网页与 API 核心域名
+DOMAIN,https://google.com,Gemini
+DOMAIN,ai.google.dev,Gemini
+DOMAIN,https://googleapis.com,Gemini
+DOMAIN,https://googleapis.com,Gemini
+DOMAIN-SUFFIX,https://google.com,Gemini
+DOMAIN-SUFFIX,deepmind.com,Gemini
+DOMAIN-SUFFIX,deepmind.google,Gemini
+
+# 辅助与验证域名（防止出现地区不支持报错）
+DOMAIN,https://googleapis.com,Gemini
+DOMAIN,https://googleapis.com,Gemini
