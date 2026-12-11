@@ -1,0 +1,9 @@
+# NAME: Muse
+# Meta Muse 网页和 App
+DOMAIN-SUFFIX,muse.ai
+# Meta 的登录、接口和静态资源域名也用于其他 Meta 产品。
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,cdninstagram.com
