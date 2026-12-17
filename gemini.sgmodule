@@ -1,17 +1,18 @@
 #!name=Google Gemini 分流
-#!desc=将 Google Gemini 相关域名分流至指定策略组
+#!desc=将 Gemini 网页、App 和 API 流量交给主配置的 AllServer 策略组，可在代理页面手动选节点。
 #!system=ios
 
 [Rule]
-# Gemini 网页与 API 核心域名
-DOMAIN,https://google.com,Gemini
-DOMAIN,ai.google.dev,Gemini
-DOMAIN,https://googleapis.com,Gemini
-DOMAIN,https://googleapis.com,Gemini
-DOMAIN-SUFFIX,https://google.com,Gemini
-DOMAIN-SUFFIX,deepmind.com,Gemini
-DOMAIN-SUFFIX,deepmind.google,Gemini
-
-# 辅助与验证域名（防止出现地区不支持报错）
-DOMAIN,https://googleapis.com,Gemini
-DOMAIN,https://googleapis.com,Gemini
+DOMAIN-SUFFIX,gemini.google.com,AllServer
+DOMAIN,gemini.google,AllServer
+DOMAIN,bard.google.com,AllServer
+DOMAIN,gemini.gstatic.com,AllServer
+DOMAIN,geminiweb-pa.clients.google.com,AllServer
+DOMAIN,geminiweb-pa.clients6.google.com,AllServer
+DOMAIN,robinfrontend-pa.googleapis.com,AllServer
+DOMAIN,aistudio.google.com,AllServer
+DOMAIN,ai.studio,AllServer
+DOMAIN,ai.google.dev,AllServer
+DOMAIN,generativelanguage.googleapis.com,AllServer
+DOMAIN-SUFFIX,deepmind.com,AllServer
+DOMAIN-SUFFIX,deepmind.google,AllServer
